@@ -1,0 +1,13 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --primary:aliceblue;
+    --accent: aqua;
+    --background: black;
+    --text:black;
+    --footer: black;
+    --main-font: cursive;
+}

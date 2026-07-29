@@ -1,0 +1,231 @@
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: #111;
+    color: white;
+
+    padding: 70px 6% 20px;
+}
+
+
+/* Main Footer Layout */
+
+.footer-container {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 70px;
+
+    padding-bottom: 50px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.footer-about h2 {
+    display: inline-block;
+
+    color: orange;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 20px;
+}
+
+
+.footer-about p {
+    max-width: 400px;
+
+    color: #bbb;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+.footer-section h3 {
+    color: white;
+
+    font-size: 1.2rem;
+
+    margin-bottom: 20px;
+}
+
+
+.footer-section h3::after {
+    content: "";
+
+    display: block;
+
+    width: 35px;
+    height: 3px;
+
+    background-color: orange;
+
+    margin-top: 8px;
+
+    border-radius: 5px;
+}
+
+
+/* =========================
+   VERTICAL NAVIGATION
+========================= */
+
+.footer-nav {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 14px;
+}
+
+
+.footer-nav a {
+    color: #bbb;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s,
+        transform 0.3s;
+}
+
+
+.footer-nav a:hover {
+    color: orange;
+
+    transform: translateX(6px);
+}
+
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+
+.footer-social {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 14px;
+}
+
+
+.footer-social a {
+    color: #bbb;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s,
+        transform 0.3s;
+}
+
+
+.footer-social a:hover {
+    color: orange;
+
+    transform: translateX(6px);
+}
+
+
+/* =========================
+   BOTTOM FOOTER
+========================= */
+
+.footer-bottom {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #333;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: #888;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body[data-theme="light"] .site-footer {
+    background-color: #111;
+
+    color: white;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        padding: 55px 7% 20px;
+    }
+
+
+    .footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+
+    .footer-bottom {
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+}

@@ -1,0 +1,127 @@
+.hero-section {
+    min-height: 100vh;
+
+    background: burlywood;
+    color: black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 100px 5% 60px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+
+    animation: fadeinup 0.8s ease 0.25s both;
+}
+
+.highlight {
+    color: red;
+    font-family: cursive;
+}
+
+.tagline {
+    font-family: cursive;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+
+    animation: fadeinup 0.8s ease 0.4s both;
+}
+
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    animation: fadeinup 0.8s ease 0.55s both;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    background-color: red;
+    color: aliceblue;
+
+    text-decoration: none;
+    text-transform: capitalize;
+
+    font-weight: bold;
+
+    border: 1px solid orange;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s,
+        background-color 0.3s;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    background-color: purple;
+    color: antiquewhite;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 20px black;
+}
+
+
+/* Entrance Animation */
+
+@keyframes fadeinup {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Dark Mode */
+
+body[data-theme="dark"] .hero-section {
+    background: linear-gradient(135deg, #1a1a1a, #1f2937);
+    color: white;
+}
+
+body[data-theme="dark"] .highlight {
+    color: orange;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .tagline {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+}

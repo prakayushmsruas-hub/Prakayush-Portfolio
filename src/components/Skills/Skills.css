@@ -1,0 +1,302 @@
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-section {
+    padding: 90px 6% 110px;
+
+    background-color: #f5f7fa;
+    color: #111;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.skills-title {
+    font-size: 2.2rem;
+
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+
+/* Orange underline */
+
+.skills-title::after {
+    content: "";
+
+    display: block;
+
+    width: 60px;
+    height: 4px;
+
+    background-color: orange;
+
+    margin: 12px auto 0;
+
+    border-radius: 2px;
+}
+
+
+/* Subtitle */
+
+.skills-subtitle {
+    text-align: center;
+
+    color: #666;
+
+    font-size: 1rem;
+
+    margin-bottom: 45px;
+}
+
+
+/* =========================
+   SKILLS GRID
+========================= */
+
+.skill-grid {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================
+   SKILL CARD
+========================= */
+
+.skill-item {
+    background-color: white;
+
+    border: 1px solid #ddd;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    min-height: 160px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* Hover */
+
+.skill-item:hover {
+    transform: translateY(-7px);
+
+    border-color: orange;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   TOP PART
+========================= */
+
+.skill-top {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+
+/* Skill Number */
+
+.skill-number {
+    background: transparent;
+
+    color: #999;
+
+    font-size: 0.8rem;
+
+    font-weight: bold;
+}
+
+
+/* Percentage */
+
+.skill-percent {
+    background-color: #111;
+
+    color: white;
+
+    padding: 5px 11px;
+
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   SKILL NAME
+========================= */
+
+.skill-item h3 {
+    color: #222;
+
+    font-size: 1.2rem;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   PROGRESS BAR
+========================= */
+
+.skill-bar {
+    width: 100%;
+
+    height: 9px;
+
+    background-color: #e2e2e2;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.skill-progress {
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        orange,
+        red
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.8s ease;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body[data-theme="dark"] .skills-section {
+    background-color: #111;
+
+    color: white;
+}
+
+
+body[data-theme="dark"] .skills-title {
+    color: white;
+}
+
+
+body[data-theme="dark"] .skills-subtitle {
+    color: #aaa;
+}
+
+
+body[data-theme="dark"] .skill-item {
+    background-color: #1e1e1e;
+
+    border-color: #333;
+
+    box-shadow: none;
+}
+
+
+body[data-theme="dark"] .skill-item h3 {
+    color: white;
+}
+
+
+body[data-theme="dark"] .skill-number {
+    color: #888;
+}
+
+
+body[data-theme="dark"] .skill-percent {
+    background-color: orange;
+
+    color: black;
+}
+
+
+body[data-theme="dark"] .skill-bar {
+    background-color: #444;
+}
+
+
+body[data-theme="dark"] .skill-item:hover {
+    border-color: orange;
+
+    box-shadow: 0 10px 30px rgba(255, 165, 0, 0.15);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .skills-section {
+        padding: 70px 5%;
+    }
+
+
+    .skills-title {
+        font-size: 2rem;
+    }
+
+
+    .skills-subtitle {
+        font-size: 0.9rem;
+
+        margin-bottom: 35px;
+    }
+
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .skill-item {
+        min-height: auto;
+    }
+
+}
